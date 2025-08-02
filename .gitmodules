@@ -1,0 +1,27 @@
+[submodule "vendor/GameNetworkingSockets"]
+	path = vendor/GameNetworkingSockets
+	url = https://github.com/tabdroid-1/GameNetworkingSockets.git
+[submodule "vendor/SPIRV-Cross"]
+	path = vendor/SPIRV-Cross
+	url = https://github.com/KhronosGroup/SPIRV-Cross.git
+[submodule "vendor/spdlog"]
+	path = vendor/spdlog
+	url = https://github.com/gabime/spdlog.git
+[submodule "vendor/ktx"]
+	path = vendor/ktx
+	url = https://github.com/KhronosGroup/KTX-Software.git
+[submodule "vendor/SDL"]
+	path = vendor/SDL
+	url = https://github.com/libsdl-org/SDL.git
+[submodule "vendor/VulkanMemoryAllocator"]
+	path = vendor/VulkanMemoryAllocator
+	url = https://github.com/GPUOpen-LibrariesAndSDKs/VulkanMemoryAllocator.git
+[submodule "vendor/shaderc"]
+	path = vendor/shaderc
+	url = https://github.com/google/shaderc.git
+[submodule "vendor/glm"]
+	path = vendor/glm
+	url = https://github.com/g-truc/glm.git
+[submodule "vendor/enkiTS"]
+	path = vendor/enkiTS
+	url = https://github.com/dougbinks/enkiTS.git
